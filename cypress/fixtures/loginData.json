@@ -1,0 +1,28 @@
+{
+  "valid": { "username": "Admin", "password": "admin123" },
+
+  "wrongPassword": { "username": "Admin", "password": "wrongpass" },
+  "wrongUsername": { "username": "WrongUser", "password": "admin123" },
+  "emptyUsername": { "username": "", "password": "admin123" },
+  "emptyPassword": { "username": "Admin", "password": "" },
+  "emptyBoth": { "username": "", "password": "" },
+
+  "lowercaseUsername": { "username": "admin", "password": "admin123" },
+  "uppercaseUsername": { "username": "ADMIN", "password": "admin123" },
+  "uppercasePassword": { "username": "Admin", "password": "ADMIN123" },
+  "numericPassword": { "username": "Admin", "password": "123456" },
+
+  "usernameSpaceFront": { "username": " Admin", "password": "admin123" },
+  "usernameSpaceBack": { "username": "Admin ", "password": "admin123" },
+  "passwordSpaceFront": { "username": "Admin", "password": " admin123" },
+  "passwordSpaceBack": { "username": "Admin", "password": "admin123 " },
+
+  "specialUsername": { "username": "@dm!n", "password": "admin123" },
+  "specialPassword": { "username": "Admin", "password": "@#$%^&*" },
+
+  "longUsername": { "username": "AdminAdminAdminAdmin", "password": "admin123" },
+  "longPassword": { "username": "Admin", "password": "admin123admin123" },
+
+  "spaceUsername": { "username": "   ", "password": "admin123" },
+  "spacePassword": { "username": "Admin", "password": "   " }
+}
